@@ -1,0 +1,62 @@
+[0.415s] Invoking command in '/home/vboxuser/burger_ws/build/burger_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vboxuser/burger_ws/src/burger_description -DCMAKE_INSTALL_PREFIX=/home/vboxuser/burger_ws/install/burger_description
+[0.688s] -- The C compiler identification is GNU 11.4.0
+[0.848s] -- The CXX compiler identification is GNU 11.4.0
+[0.871s] -- Detecting C compiler ABI info
+[1.116s] -- Detecting C compiler ABI info - done
+[1.126s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.130s] -- Detecting C compile features
+[1.131s] -- Detecting C compile features - done
+[1.146s] -- Detecting CXX compiler ABI info
+[1.554s] -- Detecting CXX compiler ABI info - done
+[1.572s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.572s] -- Detecting CXX compile features
+[1.578s] -- Detecting CXX compile features - done
+[1.606s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.149s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.461s] -- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+[2.474s] -- Found robot_state_publisher: 3.0.3 (/opt/ros/humble/share/robot_state_publisher/cmake)
+[2.702s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.741s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.802s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.914s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.023s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.302s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[3.312s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.312s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.606s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.634s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.056s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.132s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.234s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.303s] -- Looking for pthread.h
+[4.625s] -- Looking for pthread.h - found
+[4.627s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.888s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.888s] -- Found Threads: TRUE  
+[5.752s] -- Configuring done
+[5.767s] -- Generating done
+[5.773s] -- Build files have been written to: /home/vboxuser/burger_ws/build/burger_description
+[5.798s] Invoked command in '/home/vboxuser/burger_ws/build/burger_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vboxuser/burger_ws/src/burger_description -DCMAKE_INSTALL_PREFIX=/home/vboxuser/burger_ws/install/burger_description
+[5.800s] Invoking command in '/home/vboxuser/burger_ws/build/burger_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_description -- -j4 -l4
+[5.921s] Invoked command in '/home/vboxuser/burger_ws/build/burger_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_description -- -j4 -l4
+[5.944s] Invoking command in '/home/vboxuser/burger_ws/build/burger_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_description
+[5.994s] -- Install configuration: ""
+[5.994s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/urdf
+[5.994s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/urdf/burger.urdf.xacro
+[5.994s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/meshes
+[5.996s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/package_run_dependencies/burger_description
+[5.996s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/parent_prefix_path/burger_description
+[5.997s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/ament_prefix_path.sh
+[5.997s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/ament_prefix_path.dsv
+[6.000s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/path.sh
+[6.000s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/path.dsv
+[6.003s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.bash
+[6.004s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.sh
+[6.004s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.zsh
+[6.004s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.dsv
+[6.005s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.dsv
+[6.005s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/packages/burger_description
+[6.005s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/cmake/burger_descriptionConfig.cmake
+[6.005s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/cmake/burger_descriptionConfig-version.cmake
+[6.005s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.xml
+[6.012s] Invoked command in '/home/vboxuser/burger_ws/build/burger_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_description

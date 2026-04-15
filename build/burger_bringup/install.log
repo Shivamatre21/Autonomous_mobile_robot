@@ -1,0 +1,16 @@
+/home/vboxuser/burger_ws/install/burger_bringup/share/ament_index/resource_index/packages/burger_bringup
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/package.xml
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch/gazebo.launch.py
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch/slam.launch.py
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch/navigation.launch.py
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch/spawn_robot.launch.py
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/config/nav2_params.yaml
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/config/mapper_params_online_async.yaml
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/worlds/custom_world.world
+/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/rviz/nav2.rviz
+/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info/requires.txt
+/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info/SOURCES.txt
+/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info/not-zip-safe
+/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info/top_level.txt
+/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info/PKG-INFO
+/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info/dependency_links.txt

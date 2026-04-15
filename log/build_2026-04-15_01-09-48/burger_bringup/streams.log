@@ -1,0 +1,17 @@
+[2.897s] Invoking command in '/home/vboxuser/burger_ws/src/burger_bringup': PYTHONPATH=/home/vboxuser/burger_ws/build/burger_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/burger_bringup build --build-base /home/vboxuser/burger_ws/build/burger_bringup/build install --record /home/vboxuser/burger_ws/build/burger_bringup/install.log --single-version-externally-managed install_data
+[3.211s] running egg_info
+[3.219s] writing ../../build/burger_bringup/burger_bringup.egg-info/PKG-INFO
+[3.225s] writing dependency_links to ../../build/burger_bringup/burger_bringup.egg-info/dependency_links.txt
+[3.237s] writing requirements to ../../build/burger_bringup/burger_bringup.egg-info/requires.txt
+[3.238s] writing top-level names to ../../build/burger_bringup/burger_bringup.egg-info/top_level.txt
+[3.241s] reading manifest file '../../build/burger_bringup/burger_bringup.egg-info/SOURCES.txt'
+[3.245s] writing manifest file '../../build/burger_bringup/burger_bringup.egg-info/SOURCES.txt'
+[3.247s] running build
+[3.247s] running install
+[3.248s] running install_data
+[3.250s] running install_egg_info
+[3.256s] removing '/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info' (and everything under it)
+[3.259s] Copying ../../build/burger_bringup/burger_bringup.egg-info to /home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info
+[3.264s] running install_scripts
+[3.297s] writing list of installed files to '/home/vboxuser/burger_ws/build/burger_bringup/install.log'
+[3.338s] Invoked command in '/home/vboxuser/burger_ws/src/burger_bringup' returned '0': PYTHONPATH=/home/vboxuser/burger_ws/build/burger_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/burger_bringup build --build-base /home/vboxuser/burger_ws/build/burger_bringup/build install --record /home/vboxuser/burger_ws/build/burger_bringup/install.log --single-version-externally-managed install_data

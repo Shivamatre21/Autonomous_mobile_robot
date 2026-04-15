@@ -1,0 +1,4 @@
+source;share/burger_navigation/local_setup.bash
+source;share/burger_navigation/local_setup.dsv
+source;share/burger_navigation/local_setup.sh
+source;share/burger_navigation/local_setup.zsh

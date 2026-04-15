@@ -1,0 +1,35 @@
+/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+  warnings.warn(
+running egg_info
+creating ../../build/burger_bringup/burger_bringup.egg-info
+writing ../../build/burger_bringup/burger_bringup.egg-info/PKG-INFO
+writing dependency_links to ../../build/burger_bringup/burger_bringup.egg-info/dependency_links.txt
+writing requirements to ../../build/burger_bringup/burger_bringup.egg-info/requires.txt
+writing top-level names to ../../build/burger_bringup/burger_bringup.egg-info/top_level.txt
+writing manifest file '../../build/burger_bringup/burger_bringup.egg-info/SOURCES.txt'
+reading manifest file '../../build/burger_bringup/burger_bringup.egg-info/SOURCES.txt'
+writing manifest file '../../build/burger_bringup/burger_bringup.egg-info/SOURCES.txt'
+running build
+running install
+running install_data
+creating /home/vboxuser/burger_ws/install/burger_bringup/share/ament_index
+creating /home/vboxuser/burger_ws/install/burger_bringup/share/ament_index/resource_index
+creating /home/vboxuser/burger_ws/install/burger_bringup/share/ament_index/resource_index/packages
+copying resource/burger_bringup -> /home/vboxuser/burger_ws/install/burger_bringup/share/ament_index/resource_index/packages
+copying package.xml -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup
+creating /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch
+copying launch/gazebo.launch.py -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch
+copying launch/slam.launch.py -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch
+copying launch/navigation.launch.py -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch
+copying launch/spawn_robot.launch.py -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/launch
+creating /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/config
+copying config/nav2_params.yaml -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/config
+copying config/mapper_params_online_async.yaml -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/config
+creating /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/worlds
+copying worlds/custom_world.world -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/worlds
+creating /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/rviz
+copying rviz/nav2.rviz -> /home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/rviz
+running install_egg_info
+Copying ../../build/burger_bringup/burger_bringup.egg-info to /home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages/burger_bringup-0.1.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/vboxuser/burger_ws/build/burger_bringup/install.log'

@@ -1,0 +1,16 @@
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/urdf/burger.urdf.xacro
+/home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/package_run_dependencies/burger_description
+/home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/parent_prefix_path/burger_description
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/ament_prefix_path.sh
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/ament_prefix_path.dsv
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/path.sh
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/path.dsv
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.bash
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.sh
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.zsh
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.dsv
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.dsv
+/home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/packages/burger_description
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/cmake/burger_descriptionConfig.cmake
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/cmake/burger_descriptionConfig-version.cmake
+/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.xml

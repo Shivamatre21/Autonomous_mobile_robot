@@ -1,0 +1,23 @@
+[0.626s] Invoking command in '/home/vboxuser/burger_ws/build/burger_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_description -- -j4 -l4
+[0.816s] Invoked command in '/home/vboxuser/burger_ws/build/burger_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_description -- -j4 -l4
+[0.816s] Invoking command in '/home/vboxuser/burger_ws/build/burger_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_description
+[0.833s] -- Install configuration: ""
+[0.834s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/urdf
+[0.834s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/urdf/burger.urdf.xacro
+[0.835s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/meshes
+[0.835s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/package_run_dependencies/burger_description
+[0.836s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/parent_prefix_path/burger_description
+[0.836s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/ament_prefix_path.sh
+[0.836s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/ament_prefix_path.dsv
+[0.837s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/path.sh
+[0.850s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/environment/path.dsv
+[0.850s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.bash
+[0.856s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.sh
+[0.882s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.zsh
+[0.883s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/local_setup.dsv
+[0.884s] -- Installing: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.dsv
+[0.884s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/ament_index/resource_index/packages/burger_description
+[0.884s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/cmake/burger_descriptionConfig.cmake
+[0.884s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/cmake/burger_descriptionConfig-version.cmake
+[0.884s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.xml
+[0.936s] Invoked command in '/home/vboxuser/burger_ws/build/burger_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_description

@@ -1,0 +1,254 @@
+[0.181s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.183s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x73cce2461450>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73cce2460dc0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73cce2460dc0>>, mixin_verb=('build',))
+[0.434s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.435s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.435s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.435s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.435s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.435s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.435s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/vboxuser/burger_ws'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.435s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.436s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.451s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.452s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.453s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extension 'ignore'
+[0.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extension 'ignore_ament_install'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extensions ['colcon_pkg']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extension 'colcon_pkg'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extensions ['colcon_meta']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extension 'colcon_meta'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extensions ['ros']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_bringup) by extension 'ros'
+[0.458s] DEBUG:colcon.colcon_core.package_identification:Package 'src/burger_bringup' with type 'ros.ament_python' and name 'burger_bringup'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extensions ['ignore', 'ignore_ament_install']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extension 'ignore'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extension 'ignore_ament_install'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extensions ['colcon_pkg']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extension 'colcon_pkg'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extensions ['colcon_meta']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extension 'colcon_meta'
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extensions ['ros']
+[0.460s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_description) by extension 'ros'
+[0.461s] DEBUG:colcon.colcon_core.package_identification:Package 'src/burger_description' with type 'ros.ament_cmake' and name 'burger_description'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extension 'ignore'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extension 'ignore_ament_install'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extensions ['colcon_pkg']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extension 'colcon_pkg'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extensions ['colcon_meta']
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extension 'colcon_meta'
+[0.461s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extensions ['ros']
+[0.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/burger_navigation) by extension 'ros'
+[0.462s] DEBUG:colcon.colcon_core.package_identification:Package 'src/burger_navigation' with type 'ros.ament_cmake' and name 'burger_navigation'
+[0.462s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.462s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.462s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.462s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.463s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.535s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.536s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.539s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 328 installed packages in /opt/ros/humble
+[0.543s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.604s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'cmake_args' from command line to 'None'
+[0.605s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'cmake_target' from command line to 'None'
+[0.605s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.605s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.605s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.606s] Level 5:colcon.colcon_core.verb:set package 'burger_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.606s] DEBUG:colcon.colcon_core.verb:Building package 'burger_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vboxuser/burger_ws/build/burger_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vboxuser/burger_ws/install/burger_bringup', 'merge_install': False, 'path': '/home/vboxuser/burger_ws/src/burger_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.607s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'cmake_args' from command line to 'None'
+[0.607s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'cmake_target' from command line to 'None'
+[0.607s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.608s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.608s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.608s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.608s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.608s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.608s] Level 5:colcon.colcon_core.verb:set package 'burger_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.609s] DEBUG:colcon.colcon_core.verb:Building package 'burger_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vboxuser/burger_ws/build/burger_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vboxuser/burger_ws/install/burger_description', 'merge_install': False, 'path': '/home/vboxuser/burger_ws/src/burger_description', 'symlink_install': False, 'test_result_base': None}
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'cmake_args' from command line to 'None'
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'cmake_target' from command line to 'None'
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.609s] Level 5:colcon.colcon_core.verb:set package 'burger_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.609s] DEBUG:colcon.colcon_core.verb:Building package 'burger_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vboxuser/burger_ws/build/burger_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vboxuser/burger_ws/install/burger_navigation', 'merge_install': False, 'path': '/home/vboxuser/burger_ws/src/burger_navigation', 'symlink_install': False, 'test_result_base': None}
+[0.610s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.612s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.613s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/vboxuser/burger_ws/src/burger_bringup' with build type 'ament_python'
+[0.613s] Level 1:colcon.colcon_core.shell:create_environment_hook('burger_bringup', 'ament_prefix_path')
+[0.618s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.618s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/hook/ament_prefix_path.ps1'
+[0.622s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/hook/ament_prefix_path.dsv'
+[0.625s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/hook/ament_prefix_path.sh'
+[0.632s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.632s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.643s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/vboxuser/burger_ws/src/burger_description' with build type 'ament_cmake'
+[0.644s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/vboxuser/burger_ws/src/burger_description'
+[0.645s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.645s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.658s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/vboxuser/burger_ws/src/burger_navigation' with build type 'ament_cmake'
+[0.659s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/vboxuser/burger_ws/src/burger_navigation'
+[0.659s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.660s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.044s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/vboxuser/burger_ws/src/burger_bringup'
+[1.047s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.048s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.059s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/burger_ws/build/burger_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vboxuser/burger_ws/src/burger_description -DCMAKE_INSTALL_PREFIX=/home/vboxuser/burger_ws/install/burger_description
+[1.105s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/burger_ws/build/burger_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vboxuser/burger_ws/src/burger_navigation -DCMAKE_INSTALL_PREFIX=/home/vboxuser/burger_ws/install/burger_navigation
+[2.541s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/burger_ws/src/burger_bringup': PYTHONPATH=/home/vboxuser/burger_ws/build/burger_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/burger_bringup build --build-base /home/vboxuser/burger_ws/build/burger_bringup/build install --record /home/vboxuser/burger_ws/build/burger_bringup/install.log --install-scripts $base/lib/burger_bringup --single-version-externally-managed install_data
+[3.467s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/burger_ws/src/burger_bringup' returned '0': PYTHONPATH=/home/vboxuser/burger_ws/build/burger_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/burger_bringup build --build-base /home/vboxuser/burger_ws/build/burger_bringup/build install --record /home/vboxuser/burger_ws/build/burger_bringup/install.log --install-scripts $base/lib/burger_bringup --single-version-externally-managed install_data
+[3.490s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_bringup' for CMake module files
+[3.491s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_bringup' for CMake config files
+[3.492s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_bringup/lib'
+[3.493s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_bringup/bin'
+[3.493s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_bringup/lib/pkgconfig/burger_bringup.pc'
+[3.494s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_bringup/lib/python3.10/site-packages'
+[3.494s] Level 1:colcon.colcon_core.shell:create_environment_hook('burger_bringup', 'pythonpath')
+[3.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/hook/pythonpath.ps1'
+[3.496s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/hook/pythonpath.dsv'
+[3.497s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/hook/pythonpath.sh'
+[3.498s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_bringup/bin'
+[3.498s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(burger_bringup)
+[3.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/package.ps1'
+[3.502s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/package.dsv'
+[3.505s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/package.sh'
+[3.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/package.bash'
+[3.517s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_bringup/share/burger_bringup/package.zsh'
+[3.521s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/burger_ws/install/burger_bringup/share/colcon-core/packages/burger_bringup)
+[6.442s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/burger_ws/build/burger_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vboxuser/burger_ws/src/burger_description -DCMAKE_INSTALL_PREFIX=/home/vboxuser/burger_ws/install/burger_description
+[6.444s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/burger_ws/build/burger_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_description -- -j4 -l4
+[6.571s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/burger_ws/build/burger_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_description -- -j4 -l4
+[6.588s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/burger_ws/build/burger_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_description
+[6.652s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(burger_description)
+[6.653s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description' for CMake module files
+[6.653s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description' for CMake config files
+[6.653s] Level 1:colcon.colcon_core.shell:create_environment_hook('burger_description', 'cmake_prefix_path')
+[6.654s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/hook/cmake_prefix_path.ps1'
+[6.656s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/burger_ws/build/burger_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_description
+[6.657s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/hook/cmake_prefix_path.dsv'
+[6.657s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/hook/cmake_prefix_path.sh'
+[6.658s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description/bin'
+[6.658s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description/lib/pkgconfig/burger_description.pc'
+[6.659s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description/lib/python3.10/site-packages'
+[6.659s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description/bin'
+[6.660s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.ps1'
+[6.660s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.dsv'
+[6.661s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.sh'
+[6.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.bash'
+[6.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.zsh'
+[6.666s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/burger_ws/install/burger_description/share/colcon-core/packages/burger_description)
+[6.667s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(burger_description)
+[6.668s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description' for CMake module files
+[6.669s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description' for CMake config files
+[6.671s] Level 1:colcon.colcon_core.shell:create_environment_hook('burger_description', 'cmake_prefix_path')
+[6.671s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/hook/cmake_prefix_path.ps1'
+[6.676s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/hook/cmake_prefix_path.dsv'
+[6.678s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/hook/cmake_prefix_path.sh'
+[6.681s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description/bin'
+[6.681s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description/lib/pkgconfig/burger_description.pc'
+[6.681s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description/lib/python3.10/site-packages'
+[6.682s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_description/bin'
+[6.682s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.ps1'
+[6.685s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.dsv'
+[6.688s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.sh'
+[6.689s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.bash'
+[6.691s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_description/share/burger_description/package.zsh'
+[6.692s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/burger_ws/install/burger_description/share/colcon-core/packages/burger_description)
+[6.793s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/burger_ws/build/burger_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vboxuser/burger_ws/src/burger_navigation -DCMAKE_INSTALL_PREFIX=/home/vboxuser/burger_ws/install/burger_navigation
+[6.794s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/burger_ws/build/burger_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_navigation -- -j4 -l4
+[6.928s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/burger_ws/build/burger_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_navigation -- -j4 -l4
+[6.941s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/burger_ws/build/burger_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_navigation
+[6.984s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(burger_navigation)
+[6.985s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation' for CMake module files
+[6.986s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation' for CMake config files
+[6.988s] Level 1:colcon.colcon_core.shell:create_environment_hook('burger_navigation', 'cmake_prefix_path')
+[6.992s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/hook/cmake_prefix_path.ps1'
+[7.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/burger_ws/build/burger_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_navigation
+[7.001s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/hook/cmake_prefix_path.dsv'
+[7.004s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/hook/cmake_prefix_path.sh'
+[7.006s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation/bin'
+[7.007s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation/lib/pkgconfig/burger_navigation.pc'
+[7.007s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation/lib/python3.10/site-packages'
+[7.008s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation/bin'
+[7.009s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.ps1'
+[7.011s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.dsv'
+[7.013s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.sh'
+[7.014s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.bash'
+[7.015s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.zsh'
+[7.016s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/burger_ws/install/burger_navigation/share/colcon-core/packages/burger_navigation)
+[7.017s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(burger_navigation)
+[7.018s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation' for CMake module files
+[7.020s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation' for CMake config files
+[7.020s] Level 1:colcon.colcon_core.shell:create_environment_hook('burger_navigation', 'cmake_prefix_path')
+[7.021s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/hook/cmake_prefix_path.ps1'
+[7.022s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/hook/cmake_prefix_path.dsv'
+[7.024s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/hook/cmake_prefix_path.sh'
+[7.028s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation/bin'
+[7.028s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation/lib/pkgconfig/burger_navigation.pc'
+[7.029s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation/lib/python3.10/site-packages'
+[7.030s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/burger_ws/install/burger_navigation/bin'
+[7.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.ps1'
+[7.032s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.dsv'
+[7.033s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.sh'
+[7.037s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.bash'
+[7.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.zsh'
+[7.040s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/burger_ws/install/burger_navigation/share/colcon-core/packages/burger_navigation)
+[7.041s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[7.042s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[7.042s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[7.046s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[7.073s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[7.073s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[7.075s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[7.125s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[7.126s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vboxuser/burger_ws/install/local_setup.ps1'
+[7.129s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/vboxuser/burger_ws/install/_local_setup_util_ps1.py'
+[7.133s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vboxuser/burger_ws/install/setup.ps1'
+[7.136s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vboxuser/burger_ws/install/local_setup.sh'
+[7.138s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/vboxuser/burger_ws/install/_local_setup_util_sh.py'
+[7.140s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vboxuser/burger_ws/install/setup.sh'
+[7.142s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vboxuser/burger_ws/install/local_setup.bash'
+[7.146s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vboxuser/burger_ws/install/setup.bash'
+[7.150s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vboxuser/burger_ws/install/local_setup.zsh'
+[7.152s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vboxuser/burger_ws/install/setup.zsh'

@@ -1,0 +1,9 @@
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/uninstall.dir
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/burger_navigation_uninstall.dir
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/test.dir
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/edit_cache.dir
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/rebuild_cache.dir
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/list_install_components.dir
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/install.dir
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/install/local.dir
+/home/vboxuser/burger_ws/build/burger_navigation/CMakeFiles/install/strip.dir

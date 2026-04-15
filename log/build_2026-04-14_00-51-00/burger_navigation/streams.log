@@ -1,0 +1,23 @@
+[0.532s] Invoking command in '/home/vboxuser/burger_ws/build/burger_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vboxuser/burger_ws/install/burger_bringup:/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_navigation -- -j4 -l4
+[0.659s] Invoked command in '/home/vboxuser/burger_ws/build/burger_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vboxuser/burger_ws/install/burger_bringup:/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_navigation -- -j4 -l4
+[0.660s] Invoking command in '/home/vboxuser/burger_ws/build/burger_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vboxuser/burger_ws/install/burger_bringup:/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_navigation
+[0.675s] -- Install configuration: ""
+[0.676s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/maps
+[0.677s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/maps/my_map.pgm
+[0.677s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/maps/my_map.yaml
+[0.678s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/package_run_dependencies/burger_navigation
+[0.678s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/parent_prefix_path/burger_navigation
+[0.678s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/ament_prefix_path.sh
+[0.679s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/ament_prefix_path.dsv
+[0.679s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/path.sh
+[0.679s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/path.dsv
+[0.680s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.bash
+[0.680s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.sh
+[0.682s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.zsh
+[0.687s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.dsv
+[0.687s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.dsv
+[0.687s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/packages/burger_navigation
+[0.687s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/cmake/burger_navigationConfig.cmake
+[0.687s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/cmake/burger_navigationConfig-version.cmake
+[0.687s] -- Up-to-date: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.xml
+[0.757s] Invoked command in '/home/vboxuser/burger_ws/build/burger_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/vboxuser/burger_ws/install/burger_bringup:/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_navigation

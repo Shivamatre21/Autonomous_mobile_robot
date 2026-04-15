@@ -1,0 +1,17 @@
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/maps/my_map.pgm
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/maps/my_map.yaml
+/home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/package_run_dependencies/burger_navigation
+/home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/parent_prefix_path/burger_navigation
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/ament_prefix_path.sh
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/ament_prefix_path.dsv
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/path.sh
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/path.dsv
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.bash
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.sh
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.zsh
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.dsv
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.dsv
+/home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/packages/burger_navigation
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/cmake/burger_navigationConfig.cmake
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/cmake/burger_navigationConfig-version.cmake
+/home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.xml

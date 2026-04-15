@@ -1,0 +1,6 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: rviz/VisualizationManager
+  Name: root

@@ -1,0 +1,62 @@
+[0.444s] Invoking command in '/home/vboxuser/burger_ws/build/burger_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vboxuser/burger_ws/src/burger_navigation -DCMAKE_INSTALL_PREFIX=/home/vboxuser/burger_ws/install/burger_navigation
+[0.693s] -- The C compiler identification is GNU 11.4.0
+[0.864s] -- The CXX compiler identification is GNU 11.4.0
+[0.923s] -- Detecting C compiler ABI info
+[1.355s] -- Detecting C compiler ABI info - done
+[1.388s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.397s] -- Detecting C compile features
+[1.398s] -- Detecting C compile features - done
+[1.403s] -- Detecting CXX compiler ABI info
+[1.864s] -- Detecting CXX compiler ABI info - done
+[1.895s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.896s] -- Detecting CXX compile features
+[1.897s] -- Detecting CXX compile features - done
+[1.910s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.415s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.731s] -- Found nav2_map_server: 1.1.20 (/opt/ros/humble/share/nav2_map_server/cmake)
+[2.858s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.869s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.888s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.913s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.003s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.911s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.912s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.199s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.251s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.363s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.375s] -- Looking for pthread.h
+[4.620s] -- Looking for pthread.h - found
+[4.621s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.870s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.870s] -- Found Threads: TRUE  
+[5.418s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[5.418s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[5.418s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[5.731s] -- Found nav2_amcl: 1.1.20 (/opt/ros/humble/share/nav2_amcl/cmake)
+[6.087s] -- Configuring done
+[6.098s] -- Generating done
+[6.104s] -- Build files have been written to: /home/vboxuser/burger_ws/build/burger_navigation
+[6.132s] Invoked command in '/home/vboxuser/burger_ws/build/burger_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vboxuser/burger_ws/src/burger_navigation -DCMAKE_INSTALL_PREFIX=/home/vboxuser/burger_ws/install/burger_navigation
+[6.133s] Invoking command in '/home/vboxuser/burger_ws/build/burger_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_navigation -- -j4 -l4
+[6.267s] Invoked command in '/home/vboxuser/burger_ws/build/burger_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vboxuser/burger_ws/build/burger_navigation -- -j4 -l4
+[6.280s] Invoking command in '/home/vboxuser/burger_ws/build/burger_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_navigation
+[6.302s] -- Install configuration: ""
+[6.303s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/maps
+[6.303s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/maps/my_map.pgm
+[6.304s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/maps/my_map.yaml
+[6.307s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/package_run_dependencies/burger_navigation
+[6.311s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/parent_prefix_path/burger_navigation
+[6.311s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/ament_prefix_path.sh
+[6.312s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/ament_prefix_path.dsv
+[6.312s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/path.sh
+[6.312s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/environment/path.dsv
+[6.312s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.bash
+[6.312s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.sh
+[6.313s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.zsh
+[6.321s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/local_setup.dsv
+[6.323s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.dsv
+[6.336s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/ament_index/resource_index/packages/burger_navigation
+[6.337s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/cmake/burger_navigationConfig.cmake
+[6.337s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/cmake/burger_navigationConfig-version.cmake
+[6.338s] -- Installing: /home/vboxuser/burger_ws/install/burger_navigation/share/burger_navigation/package.xml
+[6.338s] Invoked command in '/home/vboxuser/burger_ws/build/burger_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vboxuser/burger_ws/build/burger_navigation
